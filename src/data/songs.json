@@ -1,0 +1,31 @@
+[
+  {
+    "id": "suyop",
+    "title": "S*yop Kada Buntag",
+    "artist": "Angkol na Bisaya",
+    "album": "Scatter Nga Naay Tama",
+    "cover": "/covers/suyop.jpg",
+    "audio": "/audio/suyop.mp3",
+    "duration": 17,
+    "artistImage": "/artists/angkol-na-bisaya.jpg",
+    "artistBio": "Angkol na Bisaya is a bisaya solo artist. He is known for his unique style and catchy tunes. His music often reflects the culture and traditions of the Bisaya people, blending modern sounds with traditional elements.", 
+    "artistFollowers": 12500,
+    "artistVerified": false,
+    "artistHandle": "@yourhandle Label Name",
+    "credits": [
+      { "name": "Angkol na Bisaya", "role": "Main Artist" },
+      { "name": "Some Featured Artist", "role": "Featured Artist" },
+      { "name": "Some Writer", "role": "Composer • Lyricist" }
+    ],
+    "lyrics": [
+      { "time": 0, "text": "S*yop kada buntag, ang pamahaw" },
+      { "time": 2, "text": "S*yop permanente, kada adlaw" },
+      { "time": 4.5, "text": "S*yop inig lupad, dili na matugpa" },
+      { "time": 6.5, "text": "Dulag sc*tter kay perting tamaa" },
+      { "time": 8.5, "text": "S*yop kada buntag, ang pamahaw" },
+      { "time": 10.5, "text": "S*yop permanente, kada adlaw" },
+      { "time": 13, "text": "S*yop inig lupad, dili na matugpa" },
+      { "time": 15, "text": "Dulag sc*tter kay perting tamaa" }
+    ]
+  }
+]
